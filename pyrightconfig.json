@@ -1,0 +1,14 @@
+{
+  "include": [
+    "backend/app",
+    "backend/tests",
+    "backend/scripts"
+  ],
+  "extraPaths": [
+    "backend",
+    "backend/.deps"
+  ],
+  "pythonVersion": "3.12",
+  "pythonPlatform": "Windows"
+}
+
